@@ -1,0 +1,62 @@
+# Gradle
+.gradle/
+build/
+app/build/
+gradlew
+gradlew.bat
+
+# IDE
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aar
+
+# Secrets
+*.keystore
+!debug.keystore
+
+# Temp / Local
+tmp_AuthScreen_old.kt
+skills-lock.json
+.gemini/
+.agents/
+
+# Logs and Errors
+*.txt
+build_output.txt
+pure_errors*.txt
+errors.txt
+
+# Mockups and Previews
+*.html
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!tsconfig.app.json
+!tsconfig.node.json
+!google-services.json
+
+# Local Scripts
+*.js
+!eslint.config.js
+campus-connect-admin/*.js
+!campus-connect-admin/eslint.config.js
+AVD_SETUP_PROGRESS.md
+
+# Redundant Directories
+admin-dashboard/
+
+# Media / Assets (Mockups)
+demo.png
+12.png
+logo 2.png
+campus_connect_v2_mockup.html
+campus_connect_web_mockup_1.html

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    
+    <color name="brand_primary">#667C65</color>
+    <color name="brand_secondary">#7A8D79</color>
+    <color name="brand_ripple">#4E5F4D</color>
+    <color name="sage_green">#84A98C</color>
+    <color name="deep_green">#2D6A4F</color>
+    <color name="dark_bg">#121212</color>
+    <color name="text_primary">#1C1E21</color>
+    <color name="text_secondary">#606770</color>
+    <color name="text_hint">#757575</color> <!-- Explicit Hint Color -->
+    <color name="bg_light">#F1F8E9</color> <!-- Very Light Green tint -->
+
+    <!-- JSON Blueprint Colors -->
+    <color name="blueprint_sage">#9CAF88</color>
+    <color name="blueprint_deep_green">#145A32</color>
+</resources>
